@@ -1,1 +1,3 @@
-"*" *3
+course = "python programmming"
+print(course.upper())
+print(course.title())
